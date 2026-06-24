@@ -70,4 +70,5 @@ Thumbs.db
 # Google Services (e.g. APIs or Firebase)
 google-services.json
 
-.vscode
+config.bat
+node_modules
